@@ -1,0 +1,1 @@
+The official documentation is [here](https://github.com/Atmosphere/atmosphere/wiki)

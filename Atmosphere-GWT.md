@@ -7,7 +7,7 @@ These modules need to be used together and have their own transport mechanism an
 This module is a thin wrapper around the atmosphere-jquery client and adds JSON and GWT-RPC object serialization on top. On the serverside an injector is used to handle the GWT-RPC serialization, this means it integrates well with existing Atmosphere Handlers. When using plain JSON on top of Jersey an interceptor is not even needed. (Preferred) Check out the sample [gwt-wrapper-demo](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/samples/gwt-wrapper-demo)
 
 * Polling GWT-RPC [atmosphere-gwt-poll](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/modules/atmosphere-gwt-poll)
-Single independent module to enable long-polling support on top of standard GWT-RPC AsynServices. Allows you to decouple the thread, do background processing in another thread and return the result when done.
+Single independent module to enable long-polling support on top of standard GWT-RPC AsyncServices. Allows you to decouple the thread, do background processing in another thread and return the result when done.
 
 [All Samples](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/samples)
 

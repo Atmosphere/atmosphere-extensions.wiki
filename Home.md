@@ -2,4 +2,4 @@ The main documentation of official documentation Atmosphere is [here](https://gi
 
 Here is a list with module specific documentation:
 
-* [Atmosphere-GWT](wiki/Atmosphere-GWT)
+* [Atmosphere GWT](wiki/Atmosphere-GWT)

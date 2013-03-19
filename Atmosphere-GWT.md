@@ -12,4 +12,6 @@ An overview of the modules:
 * [atmospere-gwt-common](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/modules/atmosphere-gwt-common)
 Is a modules that contains some constants and interfaces shared among a few modules
 
-* 
+* [atmospere-gwt-extra](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/modules/atmosphere-gwt-extra)
+This module contains some high level features not needed for basic implementations. Like AtmosphereProxy which enables inter-window communication
+

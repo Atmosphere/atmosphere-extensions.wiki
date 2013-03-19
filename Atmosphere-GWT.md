@@ -1,7 +1,7 @@
 There a are three main modules you can choose from:
 
 * proprietary GWT modules [atmosphere-gwt-client/server](Using-GWT)
-These modules need to be used together and have their own transport mechanism and a GWT handler on the serverside. It has no other client dependencies, fully written in GWT, but does not integrate with Jersey. (Deprecated, in maintenance mode)
+These modules need to be used together and have their own transport mechanism and a GWT handler on the serverside. It has no other client dependencies, fully written in GWT, but does not integrate with Jersey. (Deprecated, in maintenance mode) See [Using GWT](Using-GWT)
 
 * Wrapper around atmosphere-jquery [atmosphere-gwt-wrapper](GWT-Wrapper)
 This module is a thin wrapper around the atmosphere-jquery client and adds JSON and GWT-RPC object serialization on top. On the serverside an injector is used to handle the GWT-RPC serialization, this means it integrates well with existing Atmosphere Handlers. When using plain JSON on top of Jersey an interceptor is not even needed. (Preferred)

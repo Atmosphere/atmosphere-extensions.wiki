@@ -5,3 +5,11 @@ This module uses its own transport mechanism and handler on the serverside. It h
 
 * Wrapper around atmosphere-jquery [atmosphere-gwt-wrapper](GWT-Wrapper)
 This module is a thin wrapper around the atmosphere-jquery client and adds JSON and GWT-RPC object serialization on top. On the serverside an injector is used to handle the GWT-RPC serialization, this means it integrates well with existing Atmosphere Handlers. When using plain JSON on top of Jersey an interceptor is not even needed. (Preferred)
+
+## GWT Modules
+An overview of the modules:
+
+* [atmospere-gwt-common](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/modules/atmosphere-gwt-common)
+Is a modules that contains some constants and interfaces shared among a few modules
+
+* 

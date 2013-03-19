@@ -9,6 +9,8 @@ This module is a thin wrapper around the atmosphere-jquery client and adds JSON 
 * Polling GWT-RPC [atmosphere-gwt-poll](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/modules/atmosphere-gwt-poll)
 Single independent module to enable long-polling support on top of standard GWT-RPC AsynServices. Allows you to decouple the thread, do background processing in another thread and return the result when done.
 
+[All Samples](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/samples)
+
 ## GWT Support Modules
 An overview of the modules:
 

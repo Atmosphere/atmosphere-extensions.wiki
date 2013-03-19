@@ -12,7 +12,6 @@ Single independent module to enable long-polling support on top of standard GWT-
 [All Samples](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/samples)
 
 ## GWT Support Modules
-An overview of the modules:
 
 * [atmospere-gwt-common](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt/modules/atmosphere-gwt-common)
 Is a modules that contains some constants and interfaces shared among a few modules

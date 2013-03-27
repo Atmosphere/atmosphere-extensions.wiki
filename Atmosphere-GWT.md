@@ -1,3 +1,5 @@
+## These modules have been superseded by the new [Atmosphere GWT 2.0](Atmosphere-GWT-2.0) modules
+
 There a are three main modules you can choose from:
 
 * proprietary GWT modules [atmosphere-gwt-client/server](Using-GWT)

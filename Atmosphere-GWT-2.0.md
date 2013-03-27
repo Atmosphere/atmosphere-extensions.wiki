@@ -2,4 +2,8 @@ _A thin GWT layer on top of atmosphere-jquery, atmosphere handlers and atmospher
 
 _TODO Improve documentation of the four modules_
 
-This module is a thin wrapper around the atmosphere-jquery client and adds JSON and GWT-RPC object serialization on top. On the serverside an injector is used to handle the GWT-RPC serialization, this means it integrates well with existing Atmosphere Handlers. When using plain JSON on top of Jersey an interceptor is not even needed. (Preferred) Check out the sample [gwt20-demo](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt20/samples/gwt20-demo)
+This module is a thin wrapper around the atmosphere-jquery client and adds JSON and GWT-RPC object serialization on top. On the serverside an injector is used to handle the GWT-RPC serialization, this means it integrates well with existing Atmosphere Handlers. When using plain JSON on top of Jersey an interceptor is not even needed. 
+
+Check out the samples
+ [gwt20-demo](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt20/samples/gwt20-demo)
+ [gwt20-jersey-demo](https://github.com/Atmosphere/atmosphere-extensions/tree/master/gwt20/samples/gwt20-jersey-demo)

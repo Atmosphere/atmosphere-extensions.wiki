@@ -6,4 +6,4 @@ This module is a thin wrapper around the atmosphere-jquery client and adds JSON 
 
 Check out the samples
  * [gwt20-demo](https://github.com/Atmosphere/atmosphere-samples/tree/master/extensions-samples/gwt/gwt20-demo)
- * [gwt20-jersey-demo](https://github.com/Atmosphere/atmosphere-samples/tree/master/extensions-samples/gwt/gwt20-jersey-demo)
+ * [gwt20-jersey-demo](https://github.com/Atmosphere/atmosphere-samples/tree/master/extensions-samples/gwt/gwt20-jersey-rpc)
